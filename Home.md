@@ -15,6 +15,8 @@
 
 - Rebuild the firmware with 1 more LED so they all light up
 
+- Move all the Build instructions into the Wiki tab of the Github
+
 - Add Warnings and improve the Build instructions in the following ways 
     - Show how to use bubble wrap when soldering to prevent damage to your board 
     - Improve the Testing instructions and visualisations 
